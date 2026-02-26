@@ -1,0 +1,72 @@
+.banagreet-background {
+  background: linear-gradient(180deg, #0f172a 0%, #111827 60%, #0b1220 100%);
+}
+
+.banagreet-clock {
+  font-size: 72px;
+  font-weight: 300;
+  color: #f8fafc;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banagreet-date {
+  font-size: 18px;
+  color: #e2e8f0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.banagreet-user-row {
+  margin-bottom: 48px;
+}
+
+.banagreet-avatar {
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.banagreet-username {
+  color: #f8fafc;
+  font-size: 13px;
+}
+
+.banagreet-login-form {
+  background: rgba(15, 23, 42, 0.35);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.banagreet-password-entry {
+  min-width: 220px;
+  min-height: 36px;
+  border-radius: 10px;
+}
+
+.banagreet-error {
+  color: #fda4af;
+  font-size: 12px;
+}
+
+.banagreet-power-btn {
+  margin-top: 16px;
+  margin-right: 16px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.35);
+}
+
+.banagreet-session-menu {
+  margin-left: 16px;
+  margin-bottom: 16px;
+}
+
+@keyframes banagreet-shake {
+  0% { transform: translateX(0px); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(6px); }
+  100% { transform: translateX(0px); }
+}
+
+.banagreet-shake {
+  animation: banagreet-shake 0.5s ease;
+}

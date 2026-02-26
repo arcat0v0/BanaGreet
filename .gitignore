@@ -1,0 +1,25 @@
+# Build output
+/target/
+
+# AI agent workspace (plans, drafts, caches)
+.sisyphus/
+.opencode/
+.claude/
+.cursor/
+.aider*
+.continue/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*

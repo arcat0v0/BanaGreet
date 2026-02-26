@@ -1,0 +1,26 @@
+[package]
+name = "banagreet"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.7" }
+async-trait = "0.1"
+clap = { version = "4.5", features = ["derive"] }
+chrono = { version = "0.4", default-features = true }
+dirs = "6.0"
+futures-util = "0.3"
+gtk = { package = "gtk4", version = "0.9" }
+image = "0.25"
+relm4 = { version = "0.9", features = ["libadwaita"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.43", features = ["io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+zbus = "5"
+greetd_ipc = { version = "0.10", features = ["tokio-codec"] }
+
+[dev-dependencies]
+tempfile = "3.13"

@@ -1,0 +1,12 @@
+# BanaGreet sway config for greetd
+# Install to /etc/greetd/sway-config
+#
+# Then set in /etc/greetd/config.toml:
+#   [default_session]
+#   command = "sway --config /etc/greetd/sway-config"
+#   user = "greeter"
+
+# Optional: set wallpaper
+# exec banagreet --wallpaper /usr/share/backgrounds/wallpaper.jpg --wallpaper-mode fill
+
+exec banagreet
